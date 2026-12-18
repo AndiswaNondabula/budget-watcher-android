@@ -1,0 +1,7 @@
+# Synthetic demonstration data for Budget Watcher.
+# These are invented examples, not real bank messages or account records.
+# Send one message body at a time to an Android emulator.
+
+FNB: Demo Account, Pur, 18/12/26 Checkers, R-49.99, Available R950.01.
+Absa: Demo Account, Pur, 18/12/26 Uber, R-80.00, Available R870.01.
+FNB: Demo Account, Dep, 18/12/26 Demo Income, R500.00, Available R1370.01.
